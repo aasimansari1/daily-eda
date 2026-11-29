@@ -153,6 +153,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 93 | seaborn `mpg` | Would recursive feature elimination find a better subset of the same size? |
 | 94 | seaborn `diamonds` | Would recursive feature elimination find a better subset of the same size? |
 | 95 | seaborn `taxis` | Would recursive feature elimination find a better subset of the same size? |
+| 96 | seaborn `planets` | Would recursive feature elimination find a better subset of the same size? |
 
 ---
 
