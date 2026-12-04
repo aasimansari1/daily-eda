@@ -157,6 +157,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 97 | seaborn `car_crashes` | Would recursive feature elimination find a better subset of the same size? |
 | 98 | sklearn `wine` | How many principal components does it take to keep 95% of the variance? |
 | 99 | sklearn `iris` | How many principal components does it take to keep 95% of the variance? |
+| 100 | sklearn `breast_cancer` | How many principal components does it take to keep 95% of the variance? |
 
 ---
 
