@@ -159,6 +159,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 99 | sklearn `iris` | How many principal components does it take to keep 95% of the variance? |
 | 100 | sklearn `breast_cancer` | How many principal components does it take to keep 95% of the variance? |
 | 101 | sklearn `diabetes` | How many principal components does it take to keep 95% of the variance? |
+| 102 | sklearn `digits` | How many principal components does it take to keep 95% of the variance? |
 
 ---
 
