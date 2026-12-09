@@ -162,6 +162,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 102 | sklearn `digits` | How many principal components does it take to keep 95% of the variance? |
 | 103 | sklearn `california_housing` | How many principal components does it take to keep 95% of the variance? |
 | 104 | seaborn `penguins` | How many principal components does it take to keep 95% of the variance? |
+| 105 | seaborn `titanic` | How many principal components does it take to keep 95% of the variance? |
 
 ---
 
