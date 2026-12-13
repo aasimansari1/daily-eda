@@ -166,6 +166,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 106 | seaborn `mpg` | How many principal components does it take to keep 95% of the variance? |
 | 107 | seaborn `diamonds` | How many principal components does it take to keep 95% of the variance? |
 | 108 | seaborn `taxis` | How many principal components does it take to keep 95% of the variance? |
+| 109 | seaborn `planets` | How many principal components does it take to keep 95% of the variance? |
 
 ---
 
