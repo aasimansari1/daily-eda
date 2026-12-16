@@ -168,6 +168,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 108 | seaborn `taxis` | How many principal components does it take to keep 95% of the variance? |
 | 109 | seaborn `planets` | How many principal components does it take to keep 95% of the variance? |
 | 110 | seaborn `car_crashes` | How many principal components does it take to keep 95% of the variance? |
+| 111 | sklearn `wine` | Does the choice of scaler change what the model can do? |
 
 ---
 
