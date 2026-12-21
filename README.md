@@ -174,6 +174,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 114 | sklearn `diabetes` | Does the choice of scaler change what the model can do? |
 | 115 | sklearn `digits` | Does the choice of scaler change what the model can do? |
 | 116 | sklearn `california_housing` | Does the choice of scaler change what the model can do? |
+| 117 | seaborn `penguins` | Does the choice of scaler change what the model can do? |
 
 ---
 
