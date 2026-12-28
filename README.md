@@ -181,6 +181,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 121 | seaborn `diamonds` | Does the choice of scaler change what the model can do? |
 | 122 | seaborn `taxis` | Does the choice of scaler change what the model can do? |
 | 123 | seaborn `planets` | Does the choice of scaler change what the model can do? |
+| 124 | seaborn `car_crashes` | Does the choice of scaler change what the model can do? |
 
 ---
 
