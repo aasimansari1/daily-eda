@@ -183,6 +183,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 123 | seaborn `planets` | Does the choice of scaler change what the model can do? |
 | 124 | seaborn `car_crashes` | Does the choice of scaler change what the model can do? |
 | 125 | sklearn `wine` | Does a non-linear model keep improving where the linear one flattens out? |
+| 126 | sklearn `iris` | Does a non-linear model keep improving where the linear one flattens out? |
 
 ---
 
