@@ -186,6 +186,7 @@ seaborn `penguins`/`tips`/`titanic`/`mpg`/`diamonds`) for 57 unique days.
 | 126 | sklearn `iris` | Does a non-linear model keep improving where the linear one flattens out? |
 | 127 | sklearn `breast_cancer` | Does a non-linear model keep improving where the linear one flattens out? |
 | 128 | sklearn `diabetes` | Does a non-linear model keep improving where the linear one flattens out? |
+| 129 | sklearn `digits` | Does a non-linear model keep improving where the linear one flattens out? |
 
 ---
 
